@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+PassportEye
+easyocr
+python-multipart
+transformers
+tesseract
